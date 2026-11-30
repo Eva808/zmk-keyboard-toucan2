@@ -195,14 +195,20 @@
             layers = <0 2 1>;
         };
 
+
+        combo_clipboard {
+            bindings = <&CLIPBOARD>;
+            key-positions = <1 2>;
+        };
+
         combo_password {
             bindings = <&PASS>;
             key-positions = <3 2>;
         };
 
-        combo_clipboard {
-            bindings = <&CLIPBOARD>;
-            key-positions = <1 2>;
+        combo_password {
+            bindings = <&kp F5>;
+            key-positions = <4 5>;
         };
 
         combo_pipe {
