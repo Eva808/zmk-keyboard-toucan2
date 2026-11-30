@@ -206,7 +206,7 @@
             key-positions = <3 2>;
         };
 
-        combo_password {
+        combo_f5 {
             bindings = <&kp F5>;
             key-positions = <4 5 >;
         };
