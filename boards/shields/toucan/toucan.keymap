@@ -260,11 +260,7 @@
             layers = <0 1 2>;
         };
 
-//        combo_redo {
-  //          bindings = <&REDO>;
-    //        key-positions = <16 5>;
-      //      layers = <0 1 2>;
-        //};
+
     };
 
     keymap {
