@@ -26,7 +26,7 @@ LOG_MODULE_DECLARE(zmk, CONFIG_ZMK_LOG_LEVEL);
 #include "battery_arc_peripheral.h"
 #include "profile_arc.h"
 #include "output_arc.h"
-//#include "chart.h"
+#include "chart.h"
 #else
 #include "battery.h"
 #include "battery_peripheral.h"
@@ -67,7 +67,7 @@ static void draw_top(lv_obj_t *widget, lv_color_t cbuf[], const struct status_st
     // Draw widgets
     draw_output_status(canvas, state);
     #if defined(CONFIG_TOUCAN_STATUS_SCREEN) && CONFIG_TOUCAN_STATUS_SCREEN == 2
-    draw_chart_status(canvas, state);
+    //draw_chart_status(canvas, state);
     #endif
     draw_layer_status(canvas, state);
     draw_profile_status(canvas, state);
