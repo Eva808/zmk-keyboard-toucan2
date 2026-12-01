@@ -28,6 +28,8 @@ LOG_MODULE_DECLARE(zmk, CONFIG_ZMK_LOG_LEVEL);
 #include "output_arc.h"
 #include "chart.h"
 #else
+/*#include "battery.h"
+#include "battery_peripheral.h"*/
 #include "battery_arc.h"
 #include "battery_arc_peripheral.h"
 #include "profile.h"
