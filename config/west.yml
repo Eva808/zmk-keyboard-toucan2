@@ -10,6 +10,9 @@ manifest:
       url-base: https://github.com/beekeeb
     - name: zmk-locale-generator
       url-base: https://github.com/joelspadin/zmk-locale-generator.git
+      #bongo cat
+    - name: dsifry
+      url-base: https://github.com/dsifry
   projects:
     - name: zmk
       remote: zmkfirmware
@@ -23,6 +26,10 @@ manifest:
       revision: main
     - name: zmk-input-zoom
       remote: beekeeb
+      revision: main
+      #bongo cat
+    - name: nice-view-mod
+      remote: dsifry 
       revision: main
   self:
     path: config
