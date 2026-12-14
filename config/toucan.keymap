@@ -185,15 +185,6 @@
             #binding-cells = <1>;
             toggle-mode = "off";
         };
-
-        magic: magic {
-            compatible = "zmk,behavior-adaptive-key";
-            #binding-cells = <0>;
-            bindings = <&none>;
-
-            magic_sy { trigger-keys = <S>; max-prior-idle-ms = <300>; bindings = <&kp Y>; };
-        };
-
     };
 
     combos {
@@ -294,7 +285,7 @@
         };
 
         ru {
-         display-name = "RU";j
+         display-name = "RU";
             bindings = <
 &kp ESC  &kp RU_CYRILLIC_SHORT_I  &kp RU_CYRILLIC_TSE  &kp RU_CYRILLIC_U  &kp RU_CYRILLIC_KA  &kp RU_CYRILLIC_IE  &kp RU_CYRILLIC_EN  &kp RU_CYRILLIC_GHE  &kp RU_CYRILLIC_SHA  &kp RU_CYRILLIC_SHCHA  &kp RU_CYRILLIC_ZE  &kp RU_CYRILLIC_HA  &kp TAB  &mt LWIN RU_CYRILLIC_EF  &mt LALT RU_CYRILLIC_YERU  &mt LSHFT RU_CYRILLIC_VE  &mt LCTRL RU_CYRILLIC_A  &kp RU_CYRILLIC_PE  &kp RU_CYRILLIC_ER  &mt RCTRL RU_CYRILLIC_O  &mt RSHFT RU_CYRILLIC_EL  &mt RALT RU_CYRILLIC_DE  &mt RGUI RU_CYRILLIC_ZHE  &kp RU_CYRILLIC_E  &to_fn 8 8  &kp RU_CYRILLIC_YA  &kp RU_CYRILLIC_CHE  &kp RU_CYRILLIC_ES  &kp RU_CYRILLIC_EM  &kp RU_CYRILLIC_I  &kp RU_CYRILLIC_TE  &RUS_SOFT_HARD  &kp RU_CYRILLIC_BE  &kp RU_CYRILLIC_YU  &kp RU_COMMA  &none  &toggle_on 7  &lt 7 RU_SPACE  &kp ENTER  &kp ENTER  &lt 5 RU_SPACE  &toggle_on 5
             >;
