@@ -185,6 +185,14 @@
             #binding-cells = <1>;
             toggle-mode = "off";
         };
+
+        magic: magic {
+            compatible = "zmk,behavior-adaptive-key";
+            #binding-cells = <0>;
+            bindings = <&none>;
+
+            magic_sy { trigger-keys = <S>; max-prior-idle-ms = <300>; bindings = <&kp Y>; };
+        };
     };
 
     combos {
