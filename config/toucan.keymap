@@ -285,8 +285,6 @@
     keymap {
         compatible = "zmk,keymap";
 
-
-//rstr
         eng {
             display-name = "ENG";
             bindings = <
@@ -296,11 +294,20 @@
                &kp TAB  &mt 
                         LWIN C   &mt 
                                  LALT R    &mt 
-                                           LSHFT S  &mt LCTRL T  &kp G  &kp M  &mt RCTRL N  &mt RSHFT E  &mt RALT I  &mt RGUI A  &kp SQT  &to_fn 8 8  &kp W  &kp J  &kp V  &kp D  &kp K  &kp X  &kp H  &kp COMMA  &kp DOT  &kp MINUS  &none  &toggle_on 7  &lt 7 SPACE  &kp ENTER  &kp ENTER  &lt 3 SPACE  &toggle_on 3
+                                           LSHFT S  &mt 
+                                                    LCTRL T  &kp G                          &kp M   &mt 
+                                                                                                    RCTRL N  &mt 
+                                                                                                             RSHFT E  &mt 
+                                                                                                                      RALT I   &mt 
+                                                                                                                               RGUI A   &kp SQT  
             //├────────┼────────┼────────┼────────┼────────┼────────┤                     ├────────┼────────┼────────┼────────┼────────┼────────┤
-               
+              &to_fn 8 8  &kp W   &kp J   &kp V     &kp D   &kp K                            &kp X  &kp H    &kp COMMA &kp DOT &kp MINUS  &none  
             //└────────┴────────┴────────┴────────┼────────┼────────┤                     ├────────┼────────┼────────┴────────┴────────┴────────┘
-                                               
+                                        &toggle_on 7 
+                                                  &lt 7 SPACE 
+                                                            &kp ENTER                      &kp ENTER 
+                                                                                                    &lt 3 SPACE 
+                                                                                                            &toggle_on 3    
                                        //└──────────────────────────┘                     └──────────────────────────┘
 
             >;
@@ -309,7 +316,30 @@
         ru {
          display-name = "RU";
             bindings = <
-&kp ESC  &kp RU_CYRILLIC_SHORT_I  &kp RU_CYRILLIC_TSE  &kp RU_CYRILLIC_U  &kp RU_CYRILLIC_KA  &kp RU_CYRILLIC_IE  &kp RU_CYRILLIC_EN  &kp RU_CYRILLIC_GHE  &kp RU_CYRILLIC_SHA  &kp RU_CYRILLIC_SHCHA  &kp RU_CYRILLIC_ZE  &kp RU_CYRILLIC_HA  &kp TAB  &mt LWIN RU_CYRILLIC_EF  &mt LALT RU_CYRILLIC_YERU  &mt LSHFT RU_CYRILLIC_VE  &mt LCTRL RU_CYRILLIC_A  &kp RU_CYRILLIC_PE  &kp RU_CYRILLIC_ER  &mt RCTRL RU_CYRILLIC_O  &mt RSHFT RU_CYRILLIC_EL  &mt RALT RU_CYRILLIC_DE  &mt RGUI RU_CYRILLIC_ZHE  &kp RU_CYRILLIC_E  &to_fn 8 8  &kp RU_CYRILLIC_YA  &kp RU_CYRILLIC_CHE  &kp RU_CYRILLIC_ES  &kp RU_CYRILLIC_EM  &kp RU_CYRILLIC_I  &kp RU_CYRILLIC_TE  &RUS_SOFT_HARD  &kp RU_CYRILLIC_BE  &kp RU_CYRILLIC_YU  &kp RU_COMMA  &none  &toggle_on 7  &lt 7 RU_SPACE  &kp ENTER  &kp ENTER  &lt 5 RU_SPACE  &toggle_on 5
+            // rows, left right
+            &kp ESC                  &kp RU_CYRILLIC_SHORT_I  &kp RU_CYRILLIC_TSE  &kp RU_CYRILLIC_U  &kp RU_CYRILLIC_KA  &kp RU_CYRILLIC_IE
+            &kp RU_CYRILLIC_EN       &kp RU_CYRILLIC_GHE      &kp RU_CYRILLIC_SHA  &kp RU_CYRILLIC_SHCHA  &kp RU_CYRILLIC_ZE  &kp RU_CYRILLIC_HA
+
+
+            &kp TAB                  &mt LWIN RU_CYRILLIC_EF  &mt LALT RU_CYRILLIC_YERU  &mt LSHFT RU_CYRILLIC_VE  &mt LCTRL RU_CYRILLIC_A  &kp RU_CYRILLIC_PE
+            &kp RU_CYRILLIC_ER       &mt RCTRL RU_CYRILLIC_O  &mt RSHFT RU_CYRILLIC_EL  &mt RALT RU_CYRILLIC_DE  &mt RGUI RU_CYRILLIC_ZHE  &kp RU_CYRILLIC_E
+
+            &to_fn 8 8               &kp RU_CYRILLIC_YA       &kp RU_CYRILLIC_CHE  &kp RU_CYRILLIC_ES  &kp RU_CYRILLIC_EM  &kp RU_CYRILLIC_I
+            &kp RU_CYRILLIC_TE       &RUS_SOFT_HARD           &kp RU_CYRILLIC_BE   &kp RU_CYRILLIC_YU  &kp RU_COMMA        &none
+
+            &toggle_on 7             &lt 7 RU_SPACE            &kp ENTER
+            &kp ENTER                &lt 5 RU_SPACE            &toggle_on 5
+
+
+            //┌─────────────────────────────────────────────────────┐                     ┌─────────────────────────────────────────────────────┐
+            
+            //├────────┼────────┼────────┼────────┼────────┼────────┐                     ┌────────┼────────┼────────┼────────┼────────┼────────┤
+            
+            //├────────┼────────┼────────┼────────┼────────┼────────┤                     ├────────┼────────┼────────┼────────┼────────┼────────┤
+            
+            //└────────┴────────┴────────┴────────┼────────┼────────┤                     ├────────┼────────┼────────┴────────┴────────┴────────┘
+            
+                                       //└──────────────────────────┘                     └──────────────────────────┘
             >;
         };
 
