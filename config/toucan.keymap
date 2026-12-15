@@ -191,8 +191,9 @@
             #binding-cells = <0>;
             bindings = <&none>;
 
-            magic_sy { trigger-keys = <S>; max-prior-idle-ms = <300>; bindings = <&kp Y>; };
-            magic_wl { trigger-keys = <W>; max-prior-idle-ms = <300>; bindings = <&kp L>; };
+            magic_sy { trigger-keys = <S>; bindings = <&kp Y>; };
+            magic_wl { trigger-keys = <W>; bindings = <&kp L>; };
+            magic_rl { trigger-keys = <R>; bindings = <&kp L>; };
         };
     };
 
