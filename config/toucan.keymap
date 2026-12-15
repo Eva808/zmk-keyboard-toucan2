@@ -194,6 +194,9 @@
             magic_sy { trigger-keys = <S>; bindings = <&kp Y>; };
             magic_wl { trigger-keys = <W>; bindings = <&kp L>; };
             magic_rl { trigger-keys = <R>; bindings = <&kp L>; };
+            magic_rl { trigger-keys = <B>; bindings = <&kp E &kp C &kp A &kp U &kp S &kp E>; };
+            magic_rl { trigger-keys = <G>; bindings = <&kp N2 &kp N0 &kp SPACE &kp N8 &kp J &kp W>; };
+            
         };
     };
 
@@ -445,8 +448,8 @@
             //├────────┼────────┼────────┼────────┼────────┼────────┐                     ┌────────┼────────┼────────┼────────┼────────┼────────┤
                &trans   &none    &kp LEFT &kp DOWN &kp RIGHT  &none                        &kp COMMA &mt 
                                                                                                     LCTRL N4  &mt
-                                                                                                           LSHFT NUMBER_5 &mt
-                                                                                                                     LALT NUMBER_6 
+                                                                                                           LSHFT N5   &mt
+                                                                                                                     LALT NN6 
                                                                                                                                &kp FSLH  &kp MINUS
             //├────────┼────────┼────────┼────────┼────────┼────────┤                     ├────────┼────────┼────────┼────────┼────────┼────────┤
             &toggle_off 7 &none  &kp LBKT  &none   &kp RBKT  &none                         &kp N0   &kp N1    &kp N2   &kp N3  &kp STAR &kp PLUS
