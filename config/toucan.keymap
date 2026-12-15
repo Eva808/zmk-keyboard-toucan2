@@ -194,9 +194,9 @@
             magic_sy { trigger-keys = <S>; bindings = <&kp Y>; };
             magic_wl { trigger-keys = <W>; bindings = <&kp L>; };
             magic_rl { trigger-keys = <R>; bindings = <&kp L>; };
-            magic_rl { trigger-keys = <B>; bindings = <&kp E &kp C &kp A &kp U &kp S &kp E>; };
-            magic_rl { trigger-keys = <G>; bindings = <&kp N2 &kp N0 &kp SPACE &kp N8 &kp J &kp W>; };
-            
+            magic_because { trigger-keys = <B>; bindings = <&kp E &kp C &kp A &kp U &kp S &kp E>; };
+            magic_code { trigger-keys = <G>; bindings = <&kp N2 &kp N0 &kp SPACE &kp N8 &kp J &kp W>; };
+
         };
     };
 
