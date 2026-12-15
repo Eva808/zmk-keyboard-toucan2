@@ -346,16 +346,17 @@
     ukr {
         display-name = "UKR";
             bindings = <
-            &kp ESC                  &kp UK_CYRILLIC_SHORT_I  &kp UK_CYRILLIC_TSE  &kp UK_CYRILLIC_U  &kp UK_CYRILLIC_KA  &kp UK_CYRILLIC_IE
-            &kp UK_CYRILLIC_EN       &UKR_H_G                  &kp UK_CYRILLIC_SHA  &kp UK_CYRILLIC_SHCHA  &kp UK_CYRILLIC_ZE  &kp UK_CYRILLIC_HA
+            // rows, left right
+            &kp ESC                  &kp UK_CYRILLIC_SHORT_I  &kp UK_CYRILLIC_TSE  &kp UK_CYRILLIC_U      &kp UK_CYRILLIC_KA  &kp UK_CYRILLIC_IE
+            &kp UK_CYRILLIC_EN       &UKR_H_G                 &kp UK_CYRILLIC_SHA  &kp UK_CYRILLIC_SHCHA  &kp UK_CYRILLIC_ZE  &kp UK_CYRILLIC_HA
 
 
-            &kp TAB                  &mt LWIN UK_CYRILLIC_EF  &UKR_I_YI  &mt LSHFT UK_CYRILLIC_VE  &mt LCTRL UK_CYRILLIC_A  &kp UK_CYRILLIC_PE
-            &kp UK_CYRILLIC_ER       &mt RCTRL UK_CYRILLIC_O  &mt RSHFT UK_CYRILLIC_EL  &mt RALT UK_CYRILLIC_DE  &mt RGUI UK_CYRILLIC_ZHE  &kp UK_UKRAINIAN_IE
+            &kp TAB                  &mt LWIN UK_CYRILLIC_EF  &UKR_I_YI                 &mt LSHFT UK_CYRILLIC_VE  &mt LCTRL UK_CYRILLIC_A  &kp UK_CYRILLIC_PE
+            &kp UK_CYRILLIC_ER       &mt RCTRL UK_CYRILLIC_O  &mt RSHFT UK_CYRILLIC_EL  &mt RALT UK_CYRILLIC_DE   &mt RGUI UK_CYRILLIC_ZHE &kp UK_UKRAINIAN_IE
 
 
-            &to_fn 8 8               &kp UK_CYRILLIC_YA       &kp UK_CYRILLIC_CHE  &kp UK_CYRILLIC_ES  &kp UK_CYRILLIC_EM  &kp UK_CYRILLIC_I
-            &kp UK_CYRILLIC_TE       &kp UK_CYRILLIC_SOFT_SIGN  &kp UK_CYRILLIC_BE  &kp UK_CYRILLIC_YU  &kp UK_COMMA  &none
+            &to_fn 8 8               &kp UK_CYRILLIC_YA         &kp UK_CYRILLIC_CHE  &kp UK_CYRILLIC_ES  &kp UK_CYRILLIC_EM  &kp UK_CYRILLIC_I
+            &kp UK_CYRILLIC_TE       &kp UK_CYRILLIC_SOFT_SIGN  &kp UK_CYRILLIC_BE   &kp UK_CYRILLIC_YU  &kp UK_COMMA        &none
 
 
             &toggle_on 7             &lt 7 UK_SPACE            &kp ENTER
@@ -366,42 +367,106 @@
         sym {
         display-name = "SYM";
             bindings = <
-&trans  &kp LS(POUND)  &kp LS(DQT)  &kp LBKT  &kp RBKT  &kp LS(DLLR)  &kp LS(PRCNT)  &kp HOME  &kp UP  &kp END  &kp SEMI  &trans  &trans  &kp AT  &mt LALT SQT  &mt LSHFT LEFT_PARENTHESIS  &mt LCTRL RIGHT_PARENTHESIS  &kp FSLH  &kp LS(STAR)  &kp LEFT  &kp DOWN  &kp RIGHT  &kp LS(COLON)  &trans  &toggle_off 3  &kp LS(EXCL)  &kp LS(QMARK)  &kp LS(LBRC)  &kp LS(RBRC)  &kp BSLH  &kp LS(CARET)  &kp LS(AMPS)  &trans  &trans  &trans  &toggle_off 3  &none  &trans  &trans  &trans  &trans  &kp PRINTSCREEN
+            //┌─────────────────────────────────────────────────────┐                     ┌─────────────────────────────────────────────────────┐
+               &trans   &kp 
+                       LS(POUND) &kp LS(DQT) 
+                                          &kp LBKT &kp RBKT &kp LS(DLLR)                  &kp LS(PRCNT) 
+                                                                                                    &kp HOME  &kp UP  &kp END  &kp SEMI  &trans
+            //├────────┼────────┼────────┼────────┼────────┼────────┐                     ┌────────┼────────┼────────┼────────┼────────┼────────┤
+               &trans   &kp AT   &mt 
+                                 LALT SQT  &mt 
+                                          LSHFT LPAR  &mt 
+                                                  LCTRL RPAR &kp FSLH                     &kp LS(STAR) 
+                                                                                                    &kp LEFT &kp DOWN &kp RIGHT &kp LS(COLON)  &trans
+            //├────────┼────────┼────────┼────────┼────────┼────────┤                     ├────────┼────────┼────────┼────────┼────────┼────────┤
+               &toggle_off 3  
+                      &kp LS(EXCL) &kp 
+                                LS(QMARK)  &kp
+                                          LS(LBRC)  &kp 
+                                                    LS(RBRC) &kp BSLH                   &kp LS(CARET) &kp
+                                                                                                     LS(AMPS)  &trans  &trans  &trans  &toggle_off 3
+            //└────────┴────────┴────────┴────────┼────────┼────────┤                     ├────────┼────────┼────────┴────────┴────────┴────────┘
+                                           &none   &trans   &trans                         &trans  &trans  &kp PRINTSCREEN
+                                       //└──────────────────────────┘                     └──────────────────────────┘
             >;
         };
 
         MOUSE {
             display-name = "MOUSE";
             bindings = <
-&none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &mkp LCLK  &mkp MCLK  &mkp RCLK  &none  &none  &none  &none  &none  &none  &none  &none  &none  &mkp MB4  &SHOW_DESKTOP  &mkp MB5  &none  &none  &none  &none  &none  &none  &none  &mkp LCLK  &mkp MCLK  &mkp RCLK  &mkp LCLK  &mkp MCLK  &mkp RCLK
+            //┌─────────────────────────────────────────────────────┐                     ┌─────────────────────────────────────────────────────┐
+               &none  &none  &none  &none  &none  &none                                      &none  &none  &none  &none  &none  &none
+            //├────────┼────────┼────────┼────────┼────────┼────────┐                     ┌────────┼────────┼────────┼────────┼────────┼────────┤
+               &none    &none  &mkp LCLK  &mkp MCLK &mkp RCLK  &none                       &none  &none  &none  &none  &none  &none
+            //├────────┼────────┼────────┼────────┼────────┼────────┤                     ├────────┼────────┼────────┼────────┼────────┼────────┤
+               &none    &none   &mkp MB4 &SHOW_DESKTOP &mkp MB5  &none                     &none  &none  &none  &none  &none  &none
+            //└────────┴────────┴────────┴────────┼────────┼────────┤                     ├────────┼────────┼────────┴────────┴────────┴────────┘
+                                         &mkp LCLK &mkp MCLK &mkp RCLK                   &mkp LCLK  &mkp MCLK  &mkp RCLK
+                                       //└──────────────────────────┘                     └──────────────────────────┘
             >;
         };
 
         sym_ru {
         display-name = "SYM_RU";
             bindings = <
-&trans  &kp LS(POUND)  &kp LS(DQT)  &kp LBKT  &kp RBKT  &kp LS(DLLR)  &kp LS(PRCNT)  &kp HOME  &kp UP  &kp END  &kp SEMI  &trans  &trans  &kp AT  &mt LALT SQT  &mt LSHFT LEFT_PARENTHESIS  &mt LCTRL RIGHT_PARENTHESIS  &kp FSLH  &kp LS(STAR)  &kp LEFT  &kp DOWN  &kp RIGHT  &kp LS(COLON)  &trans  &toggle_off 5  &kp LS(EXCL)  &kp LS(QMARK)  &kp LS(LBRC)  &kp LS(RBRC)  &kp BSLH  &kp LS(CARET)  &kp LS(AMPS)  &kp RU_COMMA  &kp RU_DOT  &kp RU_MINUS  &toggle_off 5  &none  &trans  &trans  &trans  &trans  &kp PRINTSCREEN
+            //┌─────────────────────────────────────────────────────┐                     ┌─────────────────────────────────────────────────────┐
+               &trans  &kp LS(POUND)  &kp LS(DQT)  &kp LBKT  &kp RBKT  &kp LS(DLLR)       &kp LS(PRCNT)  &kp HOME  &kp UP  &kp END  &kp SEMI  &trans
+            //├────────┼────────┼────────┼────────┼────────┼────────┐                     ┌────────┼────────┼────────┼────────┼────────┼────────┤
+               &trans  &kp AT  &mt LALT SQT  &mt LSHFT LPAR  &mt LCTRL RPAR  &kp FSLH       &kp LS(STAR)  &kp LEFT  &kp DOWN  &kp RIGHT  &kp LS(COLON)  &trans
+            //├────────┼────────┼────────┼────────┼────────┼────────┤                     ├────────┼────────┼────────┼────────┼────────┼────────┤
+               &toggle_off 5  &kp LS(EXCL)  &kp LS(QMARK)  &kp LS(LBRC)  &kp LS(RBRC)  &kp BSLH       &kp LS(CARET)  &kp LS(AMPS)  &kp RU_COMMA  &kp RU_DOT  &kp RU_MINUS  &toggle_off 5
+            //└────────┴────────┴────────┴────────┼────────┼────────┤                     ├────────┼────────┼────────┴────────┴────────┴────────┘
+                                      &none  &trans  &trans       &trans  &trans  &kp PRINTSCREEN
+                                     //└──────────────────────────┘                     └──────────────────────────┘
             >;
         };
 
         sym_uk {
         display-name = "SYM_UK";
             bindings = <
-&trans  &kp LS(POUND)  &kp LS(DQT)  &kp LBKT  &kp RBKT  &kp LS(DLLR)  &kp LS(PRCNT)  &kp HOME  &kp UP  &kp END  &kp SEMI  &trans  &trans  &kp T  &mt LALT SQT  &mt LSHFT LEFT_PARENTHESIS  &mt LCTRL RIGHT_PARENTHESIS  &kp FSLH  &kp LS(STAR)  &kp LEFT  &kp DOWN  &kp RIGHT  &kp LS(COLON)  &trans  &toggle_off 6  &kp LS(EXCL)  &kp LS(QMARK)  &kp LS(LBRC)  &kp LS(RBRC)  &kp BSLH  &kp LS(CARET)  &kp LS(AMPS)  &kp UK_COMMA  &kp UK_DOT  &kp UK_MINUS  &toggle_off 6  &none  &trans  &trans  &trans  &trans  &kp PRINTSCREEN
+            //┌─────────────────────────────────────────────────────┐                     ┌─────────────────────────────────────────────────────┐
+               &trans  &kp LS(POUND)  &kp LS(DQT)  &kp LBKT  &kp RBKT  &kp LS(DLLR)       &kp LS(PRCNT)  &kp HOME  &kp UP  &kp END  &kp SEMI  &trans
+            //├────────┼────────┼────────┼────────┼────────┼────────┐                     ┌────────┼────────┼────────┼────────┼────────┼────────┤
+               &trans  &kp T  &mt LALT SQT  &mt LSHFT LPAR  &mt LCTRL RPAR  &kp FSLH       &kp LS(STAR)  &kp LEFT  &kp DOWN  &kp RIGHT  &kp LS(COLON)  &trans
+            //├────────┼────────┼────────┼────────┼────────┼────────┤                     ├────────┼────────┼────────┼────────┼────────┼────────┤
+               &toggle_off 6  &kp LS(EXCL)  &kp LS(QMARK)  &kp LS(LBRC)  &kp LS(RBRC)  &kp BSLH       &kp LS(CARET)  &kp LS(AMPS)  &kp UK_COMMA  &kp UK_DOT  &kp UK_MINUS  &toggle_off 6
+            //└────────┴────────┴────────┴────────┼────────┼────────┤                     ├────────┼────────┼────────┴────────┴────────┴────────┘
+                                                  &none  &trans  &trans       &trans  &trans  &kp PRINTSCREEN
+                                                 //└──────────────────────────┘                     └──────────────────────────┘
             >;
         };
 
         num {
         display-name = "NUM";
             bindings = <
-&trans  &none  &kp HOME  &kp UP  &kp END  &none  &kp DOT  &kp N7  &kp N8  &kp N9  &kp EQUAL  &trans  &trans  &none  &kp LEFT  &kp DOWN  &kp RIGHT  &none  &kp COMMA  &mt LCTRL N4  &mt LSHFT NUMBER_5  &mt LALT NUMBER_6  &kp FSLH  &kp MINUS  &toggle_off 7  &none  &kp LBKT  &none  &kp RBKT  &none  &kp N0  &kp N1  &kp N2  &kp N3  &kp STAR  &kp PLUS  &trans  &trans  &trans  &trans  &trans  &kp PRINTSCREEN
+            //┌─────────────────────────────────────────────────────┐                     ┌─────────────────────────────────────────────────────┐
+               &trans   &none    &kp HOME  &kp UP  &kp END  &none                          &kp DOT  &kp N7   &kp N8   &kp N9   &kp EQUAL  &trans
+            //├────────┼────────┼────────┼────────┼────────┼────────┐                     ┌────────┼────────┼────────┼────────┼────────┼────────┤
+               &trans   &none    &kp LEFT &kp DOWN &kp RIGHT  &none                        &kp COMMA &mt 
+                                                                                                    LCTRL N4  &mt
+                                                                                                           LSHFT NUMBER_5 &mt
+                                                                                                                     LALT NUMBER_6 
+                                                                                                                               &kp FSLH  &kp MINUS
+            //├────────┼────────┼────────┼────────┼────────┼────────┤                     ├────────┼────────┼────────┼────────┼────────┼────────┤
+            &toggle_off 7 &none  &kp LBKT  &none   &kp RBKT  &none                         &kp N0   &kp N1    &kp N2   &kp N3  &kp STAR &kp PLUS
+            //└────────┴────────┴────────┴────────┼────────┼────────┤                     ├────────┼────────┼────────┴────────┴────────┴────────┘
+                                           &trans  &trans  &trans                           &trans  &trans  &kp PRINTSCREEN
+                                       //└──────────────────────────┘                     └──────────────────────────┘ 
             >;
         };
 
         fn {
         display-name = "FN";
             bindings = <
-&kp F1  &kp F2  &kp F3  &kp F4  &kp F5  &kp F6  &kp F7  &kp F8  &kp F9  &kp F10  &kp F11  &kp F12  &none  &kp LGUI  &kp LALT  &kp LSHFT  &kp LCTRL  &none  &none  &kp RCTRL  &kp RSHFT  &kp RALT  &kp RGUI  &none  &toggle_off 9  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &none  &TO_UKR  &TO_ENG  &TO_RU  &trans  &trans  &kp OUT
+            //┌─────────────────────────────────────────────────────┐                     ┌─────────────────────────────────────────────────────┐
+               &kp F1    &kp F2  &kp F3   &kp F4    &kp F5  &kp F6                          &kp F7  &kp F8   &kp F9   &kp F10  &kp F11  &kp F12
+            //├────────┼────────┼────────┼────────┼────────┼────────┐                     ┌────────┼────────┼────────┼────────┼────────┼────────┤
+                &none   &kp LGUI &kp LALT &kp LSHFT &kp LCTRL &none                         &none  &kp RCTRL &kp RSHFT &kp RALT &kp RGUI  &none
+            //├────────┼────────┼────────┼────────┼────────┼────────┤                     ├────────┼────────┼────────┼────────┼────────┼────────┤
+             &toggle_off 9  &none &none   &none     &none   &none                          &none    &none     &none    &none   &none    &none
+            //└────────┴────────┴────────┴────────┼────────┼────────┤                     ├────────┼────────┼────────┴────────┴────────┴────────┘
+                                          &TO_UKR  &TO_ENG  &TO_UKR                        &trans    &trans    &kp OUT
+                                       //└──────────────────────────┘                     └──────────────────────────┘
             >;
         };
     };
