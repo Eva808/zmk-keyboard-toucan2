@@ -192,8 +192,10 @@
             bindings = <&none>;
 
             magic_sy { trigger-keys = <S>; bindings = <&kp Y>; };
+            magic_i-apt { trigger-keys = <I>; bindings = <&kp SQT>; };
             magic_wrl { trigger-keys = <W R>; bindings = <&kp L>; };
             magic_oe { trigger-keys = <O>; bindings = <&kp E>; };
+            magic_eo { trigger-keys = <E>; bindings = <&kp O>; };
             magic_because { trigger-keys = <B>; bindings = <&kp E &kp C &kp A &kp U &kp S &kp E>; };
             magic_code { trigger-keys = <G>; bindings = <&kp N2 &kp N0 &kp SPACE &kp N8 &kp LS(J) &kp LS(W)>; };
 
