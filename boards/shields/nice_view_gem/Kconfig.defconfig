@@ -1,4 +1,6 @@
-CONFIG_ZMK_ADAPTIVE_KEY_MAX_BINDINGS=6
+config ZMK_ADAPTIVE_KEY_MAX_BINDINGS
+    int "Maximum number of trigger bindings"
+    default 8
 
 if SHIELD_NICE_VIEW_GEM
 
