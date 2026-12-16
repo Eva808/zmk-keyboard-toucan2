@@ -198,10 +198,12 @@
             magic_wrl { trigger-keys = <W R>; bindings = <&kp L>; };
             magic_oe { trigger-keys = <O>; bindings = <&kp E>; };
             magic_eo { trigger-keys = <E>; bindings = <&kp O>; };
+            magic_mn { trigger-keys = <M>; bindings = <&kp N>; };
+            magic_nm { trigger-keys = <N>; bindings = <&kp M>; };
             magic_ck { trigger-keys = <C>; bindings = <&kp K>; };
             magic_because { trigger-keys = <B>; bindings = <&kp E &kp C &kp A &kp U &kp S &kp E>; };
             magic_code { trigger-keys = <G>; bindings = <&kp N2 &kp N0 &kp SPACE &kp N8 &kp LS(J) &kp LS(W)>; };
-
+ 
         };
     };
 
@@ -387,7 +389,7 @@
             //├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤                     ├─────────────┼─────────────┼─────────────┼─────────────┼─────────────┼─────────────┤
                 &none            &none      &mkp MB4      &SHOW_DESKTOP    &mkp MB5     &none                               &none        &none          &none           &none       &none         &none
             //└─────────────┴─────────────┴─────────────┴─────────────┼─────────────┼─────────────┤                     ├─────────────┼─────────────┼─────────────┴─────────────┴─────────────┴─────────────┘
-                                                           &mkp LCLK    &mkp MCLK       &mkp RCLK                           &mkp LCLK   &mkp MCLK      &mkp RCLK
+                                                           &none        &kp SPACE       &none                               &none        &kp SPACE       &none
                                                       //└─────────────┴─────────────┴─────────────┘                     └─────────────┴─────────────┴─────────────┘
             >;
         };
