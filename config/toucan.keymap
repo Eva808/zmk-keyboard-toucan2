@@ -146,15 +146,7 @@
             compatible = "zmk,behavior-tap-dance";
             label = "UKR_I_YI";
             #binding-cells = <0>;
-            tapping-term-ms = <200>;
             bindings = <&kp UK_UKRAINIAN_I>, <&kp UK_CYRILLIC_YI>;
-        };
-
-        UKR_I_YI: UKR_I_YI {
-            compatible = "zmk,behavior-tap-dance";
-            label = "UKR_I_YI";
-            #binding-cells = <0>;
-            bindings = <&kp UK_CYRILLIC_GHE>, <&kp UK_CYRILLIC_GHE_UPTURN>;
         };
 
         UKR_H_G: UKR_H_G {
