@@ -145,6 +145,7 @@
         UKR_I_YI: UKR_I_YI {
             compatible = "zmk,behavior-tap-dance";
             label = "UKR_I_YI";
+            flavor = "tap-preferred";
             #binding-cells = <0>;
             bindings =
                 <&mt LA(UK_UKRAINIAN_I) UK_UKRAINIAN_I>,
@@ -201,7 +202,7 @@
             magic_mn { trigger-keys = <M>; bindings = <&kp N>; };
             magic_nm { trigger-keys = <N>; bindings = <&kp M>; };
             magic_ck { trigger-keys = <C>; bindings = <&kp K>; };
-            magic_because { trigger-keys = <B>; bindings = <&kp E &kp C &kp A &kp U &kp S &kp E>; };
+            magic_because { trigger-keys = <B>; bindings = <&kp E &kp C &kp A &kp U &kp S &kp E &kp SPACE>; };
             magic_code { trigger-keys = <G>; bindings = <&kp N2 &kp N0 &kp SPACE &kp N8 &kp LS(J) &kp LS(W)>; };
  
         };
