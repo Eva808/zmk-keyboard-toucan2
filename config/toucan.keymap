@@ -142,13 +142,21 @@
                 display-name = "Mod-Tap";
             };
 
+        yi: yi {
+                compatible = "zmk,behavior-hold-tap";
+                #binding-cells = <2>;
+                flavor = "tap-preferred";
+                tapping-term-ms = <230>;
+                bindings = <&kp>, <&kp>;
+                display-name = "yi";
+            };            
+
         UKR_I_YI: UKR_I_YI {
             compatible = "zmk,behavior-tap-dance";
             label = "UKR_I_YI";
-            flavor = "tap-preferred";
             #binding-cells = <0>;
             bindings =
-                <&mt LA(UK_UKRAINIAN_I) UK_UKRAINIAN_I>,
+                <&yi LA(UK_UKRAINIAN_I) UK_UKRAINIAN_I>,
                 <&kp UK_CYRILLIC_YI>;
         };
 
